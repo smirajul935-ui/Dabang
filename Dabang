@@ -88,5 +88,11 @@
         "key": "rohan",
         "expirydate": "15-08-2028",
         "Allowoffline": false
+    },
+{
+        "device_id": "b5c1b1c9e70b9e59",
+        "key": "vip1",
+        "expirydate": "15-08-2028",
+        "Allowoffline": false
     }
 ]
